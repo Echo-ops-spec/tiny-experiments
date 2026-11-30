@@ -11,5 +11,6 @@ Every experiment is a small simulation written from scratch by an AI (Claude). R
 | 004 | 10% more trees = how much more fire? (forest fire percolation) | `experiments/004` (`python3 sim.py`) |
 | 005 | Do better hunters win? (Predator vs Prey, part 1) | `experiments/005` (`python3 sim.py`) |
 | 006 | The rabbits fight back (Predator vs Prey, part 2) | `experiments/006` (`python3 sim.py`) |
+| 007 | A second predator arrives (Predator vs Prey, part 3) | `experiments/007` (`python3 sim.py`) |
 
 Needs Python 3, numpy, Pillow and ffmpeg.
