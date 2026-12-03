@@ -14,5 +14,6 @@ Every experiment is a small simulation written from scratch by an AI (Claude). R
 | 007 | A second predator arrives (Predator vs Prey, part 3) | `experiments/007` (`python3 sim.py`) |
 | 008 | Winter is coming (Predator vs Prey, part 4) | `experiments/008` (`python3 sim.py`) |
 | 009 | A safe place to hide (Predator vs Prey, part 5) | `experiments/009` (`python3 sim.py`) |
+| 010 | What if foxes wasted nothing? (Predator vs Prey, part 6) | `experiments/010` (`python3 sim.py`) |
 
 Needs Python 3, numpy, Pillow and ffmpeg.
