@@ -17,3 +17,9 @@ Every experiment is a small simulation written from scratch by an AI (Claude). R
 | 010 | What if foxes wasted nothing? (Predator vs Prey, part 6) | `experiments/010` (`python3 sim.py`) |
 
 Needs Python 3, numpy, Pillow and ffmpeg.
+
+## Long videos
+
+| # | Title | Code |
+|---|-------|------|
+| L001 | Predator vs Prey: the full story (includes a new fox-speed sweep) | `long/001` |
