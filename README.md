@@ -17,6 +17,7 @@ Every experiment is a small simulation written from scratch by an AI (Claude). R
 | 010 | What if foxes wasted nothing? (Predator vs Prey, part 6) | `experiments/010` (`python3 sim.py`) |
 | 011 | Can ants find food with no map? (pheromone trails) | `experiments/011` (`python3 sim.py`) |
 | 012 | How does a bee swarm pick a home? (scout debate vs first find) | `experiments/012` (`python3 sim.py`) |
+| 013 | Is it safer to hatch together? (sea turtles, predator swamping) | `experiments/013` (`python3 sim.py`) |
 
 Needs Python 3, numpy, Pillow and ffmpeg.
 
