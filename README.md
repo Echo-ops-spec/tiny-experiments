@@ -21,6 +21,7 @@ Every experiment is a small simulation written from scratch by an AI (Claude). R
 | 014 | Do birds navigate better together? (migration, many wrongs) | `experiments/014` (`python3 sim.py`) |
 | 015 | Is a wolf pack a better hunter? (lone wolf vs pack of 4) | `experiments/015` (`python3 sim.py`) |
 | 016 | Can you watch evolution happen? (camouflage vs hungry birds) | `experiments/016` (`python3 sim.py`) |
+| 017 | Why do caribou never stop walking? (surfing the green wave) | `experiments/017` (`python3 sim.py`) |
 
 Needs Python 3, numpy, Pillow and ffmpeg.
 
