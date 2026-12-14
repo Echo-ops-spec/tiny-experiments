@@ -23,6 +23,7 @@ Every experiment is a small simulation written from scratch by an AI (Claude). R
 | 016 | Can you watch evolution happen? (camouflage vs hungry birds) | `experiments/016` (`python3 sim.py`) |
 | 017 | Why do caribou never stop walking? (surfing the green wave) | `experiments/017` (`python3 sim.py`) |
 | 018 | Why do gazelles jump in front of lions? (stotting as an honest signal) | `experiments/018` (`python3 sim.py`) |
+| 019 | Can a moth hear a bat coming? (bat sonar vs moth ears) | `experiments/019` (`python3 sim.py`) |
 
 Needs Python 3, numpy, Pillow and ffmpeg.
 
