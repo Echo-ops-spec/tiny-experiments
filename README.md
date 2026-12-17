@@ -26,6 +26,7 @@ Every experiment is a small simulation written from scratch by an AI (Claude). R
 | 019 | Can a moth hear a bat coming? (bat sonar vs moth ears) | `experiments/019` (`python3 sim.py`) |
 | 020 | Why do elephants follow the oldest female? (matriarch memory in a drought) | `experiments/020` (`python3 sim.py`) |
 | 021 | Where should a bear go fishing? (open river vs waterfall) | `experiments/021` (`python3 sim.py`) |
+| 022 | Is it worth having a lookout? (meerkat sentinel vs eagle) | `experiments/022` (`python3 sim.py`) |
 
 Needs Python 3, numpy, Pillow and ffmpeg.
 
