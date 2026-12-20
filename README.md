@@ -29,6 +29,7 @@ Every experiment is a small simulation written from scratch by an AI (Claude). R
 | 022 | Is it worth having a lookout? (meerkat sentinel vs eagle) | `experiments/022` (`python3 sim.py`) |
 | 023 | How do vultures find food so fast? (watching each other) | `experiments/023` (`python3 sim.py`) |
 | 024 | Why do cheetahs sneak before they sprint? (stalk vs sprint from afar) | `experiments/024` (`python3 sim.py`) |
+| 025 | Is it safe to drink at the same spot? (crocodile learns where prey drinks) | `experiments/025` (`python3 sim.py`) |
 
 Needs Python 3, numpy, Pillow and ffmpeg.
 
